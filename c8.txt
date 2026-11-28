@@ -1,0 +1,332 @@
+[PHẦN 1: TRẮC NGHIỆM NHIỀU LỰA CHỌN]
+Câu 1: Quy mô dân số thế giới năm 2020 đạt khoảng bao nhiêu tỉ người?
+A. 6,2 tỉ người.
+B. 7,8 tỉ người.
+C. 8,5 tỉ người.
+D. 9,7 tỉ người.
+Đáp án: B
+Giải thích: Theo thống kê trong SGK Địa lí 10 (bảng 19), năm 2020 dân số thế giới đạt khoảng 7,8 tỉ người.
+---
+Câu 2: Sự chênh lệch giữa tỉ suất sinh thô và tỉ suất tử thô được gọi là chỉ số nào sau đây?
+A. Tỉ suất gia tăng dân số cơ học.
+B. Tỉ suất gia tăng dân số tự nhiên.
+C. Tỉ suất nhập cư.
+D. Tỉ suất xuất cư.
+Đáp án: B
+Giải thích: Gia tăng dân số tự nhiên là sự chênh lệch giữa tỉ suất sinh thô và tỉ suất tử thô (đơn vị ‰ hoặc %).
+---
+Câu 3: Động lực phát triển dân số thế giới chủ yếu dựa vào nhân tố gia tăng nào?
+A. Gia tăng dân số cơ học.
+B. Gia tăng dân số tự nhiên.
+C. Tỉ lệ người xuất khẩu lao động.
+D. Tỉ lệ đô thị hóa.
+Đáp án: B
+Giải thích: Trên phạm vi toàn thế giới, gia tăng dân số tự nhiên là động lực phát triển dân số chủ yếu (vì nhập/xuất cư chỉ di chuyển nội bộ Trái Đất).
+---
+Câu 4: Cơ cấu dân số theo độ tuổi thường được chia thành 3 nhóm tuổi chính nào sau đây?
+A. 0 - 14 tuổi, 15 - 64 tuổi, 65 tuổi trở lên.
+B. 0 - 18 tuổi, 19 - 59 tuổi, 60 tuổi trở lên.
+C. 0 - 10 tuổi, 11 - 50 tuổi, 51 tuổi trở lên.
+D. 0 - 20 tuổi, 21 - 60 tuổi, 61 tuổi trở lên.
+Đáp án: A
+Giải thích: Ba nhóm tuổi chuẩn quốc tế là: dưới lao động (0 - 14 tuổi), trong độ tuổi lao động (15 - 64 tuổi) và quá độ tuổi lao động (65 tuổi trở lên).
+---
+Câu 5: Nhóm quốc gia có "cơ cấu dân số già" là nhóm quốc gia có tỉ lệ người từ 65 tuổi trở lên đạt mức nào?
+A. Dưới 7%.
+B. Từ 7% đến 14%.
+C. Từ 14% trở lên (hoặc nhóm 0-14 tuổi < 15%).
+D. Lớn hơn 50%.
+Đáp án: C
+Giải thích: Dân số già có tỉ lệ nhóm 65 tuổi trở lên ≥ 14% (hoặc nhóm 0-14 tuổi < 15%).
+---
+Câu 6: Dân cư trên thế giới phân bố không đều chủ yếu do tác động tổng hợp của các nhân tố nào?
+A. Chỉ do nhiệt độ và độ ẩm không khí.
+B. Trình độ phát triển lực lượng sản xuất, lịch sử khai thác lãnh thổ và điều kiện tự nhiên.
+C. Chỉ do diện tích lãnh thổ các quốc gia.
+D. Do chính sách giao thông vận tải đường không.
+Đáp án: B
+Giải thích: Phân bố dân cư chịu tác động của cả nhân tố tự nhiên (khí hậu, nguồn nước, địa hình) và nhân tố kinh tế - xã hội (trình độ sản xuất, lịch sử khai thác).
+---
+Câu 7: Mật độ dân số trung bình được tính bằng công thức nào sau đây?
+A. Số dân chia cho Diện tích (người/km²).
+B. Diện tích chia cho Số dân.
+C. Số trẻ em sinh ra chia cho Tổng số dân.
+D. Số người nhập cư trừ đi Số người xuất cư.
+Đáp án: A
+Giải thích: Mật độ dân số = Số dân / Diện tích lãnh thổ (đơn vị: người/km²).
+---
+Câu 8: Khái niệm Đô thị hóa là quá trình kinh tế - xã hội thể hiện ở đặc điểm nào sau đây?
+A. Sự giảm tỉ lệ dân số sống ở thành thị.
+B. Sự tăng nhanh số lượng và quy mô các điểm dân cư đô thị, tập trung dân cư và phổ biến lối sống đô thị.
+C. Chuyển toàn bộ nông thôn thành rừng tự nhiên.
+D. Giảm tốc độ phát triển công nghiệp và dịch vụ.
+Đáp án: B
+Giải thích: Đô thị hóa là quá trình gia tăng tỉ lệ dân đô thị, mở rộng quy mô thành phố và lan tỏa lối sống đô thị.
+---
+Câu 9: Nhân tố nào giữ vai trò quyết định đến quá trình đô thị hóa trên thế giới?
+A. Điều kiện tự nhiên và tài nguyên khoáng sản.
+B. Công nghiệp hóa và trình độ phát triển kinh tế - xã hội.
+C. Lượng mưa trung bình năm.
+D. Vị trí tiếp giáp sông biển.
+Đáp án: B
+Giải thích: Phát triển kinh tế, đặc biệt là quá trình công nghiệp hóa gắn liền với khoa học công nghệ quyết định tốc độ và quy mô đô thị hóa.
+---
+Câu 10: Ảnh hưởng tích cực lớn nhất của đô thị hóa đối với phát triển kinh tế là gì?
+A. Tăng quy mô và tỉ lệ lao động trong ngành công nghiệp - dịch vụ, thúc đẩy tăng trưởng kinh tế.
+B. Làm gia tăng ô nhiễm môi trường và ách tắc giao thông.
+C. Làm gia tăng khoảng cách giàu nghèo giữa nông thôn và thành thị.
+D. Giảm diện tích đất nông nghiệp.
+Đáp án: A
+Giải thích: Đô thị hóa thúc đẩy chuyển dịch cơ cấu kinh tế sang công nghiệp - dịch vụ, tạo việc làm và nâng cao năng suất lao động.
+---
+Câu 11: Tỉ suất sinh thô phụ thuộc chủ yếu vào yếu tố nào sau đây?
+A. Số phụ nữ trong độ tuổi sinh đẻ (15 - 49 tuổi), tâm lí xã hội và chính sách dân số.
+B. Độ cao địa hình và khí hậu.
+C. Tỉ lệ người xuất khẩu lao động.
+D. Tốc độ phát triển đường sắt.
+Đáp án: A
+Giải thích: Tỉ suất sinh thô phụ thuộc vào cấu trúc tuổi, giới tính, trình độ phát triển kinh tế, tâm lý phong tục và chính sách dân số của mỗi nước.
+---
+Câu 12: Hiện tượng "Bùng nổ dân số" thường xảy ra ở nhóm nước nào từ nửa sau thế kỷ XX?
+A. Các nước phát triển (Âu - Mỹ, Nhật Bản).
+B. Các nước đang phát triển (Châu Á, Châu Phi, Mỹ La-tinh).
+C. Các quốc gia vùng cực lạnh giá.
+D. Các quốc gia có dân số già hóa.
+Đáp án: B
+Giải thích: Bùng nổ dân số diễn ra ở các nước đang phát triển do y tế cải thiện làm tỉ suất tử giảm nhanh trong khi tỉ suất sinh vẫn giữ ở mức cao.
+---
+Câu 13: Tháp dân số có đáy rộng, thân hẹp dần lên đỉnh phản ánh cơ cấu dân số thuộc loại nào?
+A. Dân số trẻ, tỉ suất sinh cao.
+B. Dân số già, tỉ suất sinh thấp.
+C. Dân số ổn định.
+D. Dân số suy giảm.
+Đáp án: A
+Giải thích: Tháp hình tam giác (đáy rộng, đỉnh nhọn) đặc trưng cho cơ cấu dân số trẻ, sinh nhiều và tuổi thọ trung bình chưa cao.
+---
+Câu 14: Tháp dân số có đáy thu hẹp, phần thân và đỉnh mở rộng phản ánh xu hướng nào của dân số?
+A. Dân số đang trẻ hóa nhanh chóng.
+B. Dân số đang già hóa, tỉ lệ sinh giảm thấp.
+C. Tỉ lệ tử vong ở trẻ em tăng cao.
+D. Sự gia tăng dân số cơ học đột biến.
+Đáp án: B
+Giải thích: Tháp dân số hình chum (đáy hẹp, thân rộng) thể hiện mức sinh giảm, tỉ lệ người già gia tăng (dân số già).
+---
+Câu 15: Nguồn lao động của một quốc gia được xác định là bộ phận dân số trong độ tuổi nào?
+A. Dưới 15 tuổi.
+B. Trong độ tuổi lao động có khả năng lao động theo quy định của pháp luật.
+C. Trên 65 tuổi.
+D. Toàn bộ dân số sinh sống trên lãnh thổ.
+Đáp án: B
+Giải thích: Nguồn lao động bao gồm bộ phận dân số trong độ tuổi lao động có khả năng lao động (bao gồm cả người đang làm việc và người thất nghiệp có nhu cầu).
+---
+Câu 16: Khu vực nào sau đây trên thế giới có mật độ dân số trung bình cao nhất?
+A. Bắc Á, Bắc Mỹ và Châu Đại Dương.
+B. Đông Á, Nam Á, Đông Nam Á và Tây Âu.
+C. Hoang mạc Xa-ha-ra và vùng ven Bắc Băng Dương.
+D. Quần đảo Ăng-ti và rừng A-ma-zon.
+Đáp án: B
+Giải thích: Đông Á, Nam Á, Đông Nam Á và Tây/Trung Âu là các trung tâm tập trung dân cư đông đúc nhất thế giới do đồng bằng rộng và kinh tế phát triển.
+---
+Câu 17: Gia tăng dân số cơ học là sự chênh lệch giữa:
+A. Tỉ suất sinh thô và Tỉ suất tử thô.
+B. Tỉ suất nhập cư và Tỉ suất xuất cư.
+C. Tỉ lệ sinh trẻ nam và Tỉ lệ sinh trẻ nữ.
+D. Số người làm việc và Số người thất nghiệp.
+Đáp án: B
+Giải thích: Gia tăng cơ học = Tỉ suất nhập cư - Tỉ suất xuất cư.
+---
+Câu 18: Tỉ lệ dân thành thị của thế giới năm 2020 đạt khoảng bao nhiêu %?
+A. 29,6%.
+B. 43,8%.
+C. 56,2%.
+D. 80,0%.
+Đáp án: C
+Giải thích: Theo SGK Địa lí 10 (bảng 20.2), năm 2020 tỉ lệ dân thành thị toàn thế giới đạt 56,2%.
+---
+Câu 19: Lối sống đô thị lan truyền rộng rãi về nông thôn mà không phụ thuộc vào việc gia tăng dân số thành thị được gọi là hiện tượng gì?
+A. Đô thị hóa tự phát.
+B. Đô thị hóa lối sống (hoặc sự lan tỏa lối sống đô thị).
+C. Siêu đô thị hóa.
+D. Di dân cưỡng bức.
+Đáp án: B
+Giải thích: Đô thị hóa lối sống là sự lan tỏa cách sống, tiêu dùng, văn hóa đô thị về khu vực nông thôn nhờ viễn thông và giao thông.
+---
+Câu 20: Hệ quả tiêu cực của quá trình đô thị hóa tự phát (không gắn liền với công nghiệp hóa) ở các nước đang phát triển là gì?
+A. Thiếu việc làm, tệ nạn xã hội, ô nhiễm môi trường và quá tải hạ tầng đô thị.
+B. Tăng nhanh năng suất lao động nông nghiệp.
+C. Thúc đẩy hiện tượng già hóa dân số.
+D. Giảm tỉ lệ thất nghiệp ở nông thôn.
+Đáp án: A
+Giải thích: Đô thị hóa tự phát di dân ồ ạt về thành thị làm xuất hiện các khu ổ chuột, thất nghiệp, ô nhiễm và ách tắc giao thông.
+---
+Câu 21: Cơ cấu sinh học của dân số bao gồm hai cơ cấu thành phần nào?
+A. Cơ cấu theo giới tính và cơ cấu theo tuổi.
+B. Cơ cấu theo lao động và cơ cấu theo trình độ văn hóa.
+C. Cơ cấu theo dân tộc và cơ cấu theo tôn giáo.
+D. Cơ cấu theo ngành kinh tế và thành phần kinh tế.
+Đáp án: A
+Giải thích: Cơ cấu sinh học bao gồm cơ cấu theo giới (nam/nữ) và cơ cấu theo độ tuổi.
+---
+Câu 22: Tỉ số giới tính được tính bằng:
+A. Số nam so với 100 nữ (hoặc phần trăm nam trong tổng số dân).
+B. Số nữ chia cho số nam nhân 1000.
+C. Số trẻ em trai sinh ra trong năm.
+D. Số người cao tuổi nam chia cho người cao tuổi nữ.
+Đáp án: A
+Giải thích: Tỉ số giới tính biểu thị số nam tương ứng với 100 nữ (Tsi = Snam / Snữ * 100).
+---
+Câu 23: Dân số "vàng" là cơ cấu dân số có đặc điểm nào sau đây?
+A. Tỉ lệ người già trên 65 tuổi > 30%.
+B. Tỉ lệ người trong độ tuổi lao động (15 - 64 tuổi) chiếm từ 2/3 (≥ 66%) tổng số dân trở lên.
+C. Tỉ lệ trẻ em dưới 15 tuổi > 50%.
+D. Tỉ lệ nữ giới cao gấp 2 lần nam giới.
+Đáp án: B
+Giải thích: Cơ cấu dân số vàng xảy ra khi tỉ lệ người trong độ tuổi lao động gấp đôi tỉ lệ người phụ thuộc (chiếm ≥ 66% tổng dân số).
+---
+Câu 24: Nhóm ngành kinh tế nào sau đây thuộc Khu vực II trong phân loại cơ cấu kinh tế theo ngành?
+A. Nông nghiệp, lâm nghiệp và thủy sản.
+B. Công nghiệp và xây dựng.
+C. Dịch vụ, tài chính và du lịch.
+D. Y tế, giáo dục và quản lý nhà nước.
+Đáp án: B
+Giải thích: Khu vực I: Nông - lâm - thủy sản; Khu vực II: Công nghiệp - xây dựng; Khu vực III: Dịch vụ.
+---
+Câu 25: Ở các nước phát triển, tỉ lệ lao động tập trung cao nhất ở khu vực kinh tế nào?
+A. Khu vực I (Nông nghiệp).
+B. Khu vực II (Công nghiệp).
+C. Khu vực III (Dịch vụ).
+D. Phân bố đều cả 3 khu vực.
+Đáp án: C
+Giải thích: Các nước phát triển có trình độ cao nên lực lượng lao động tập trung chủ yếu ở khu vực III (Dịch vụ, chiếm 60 - 80%).
+---
+Câu 26: Yếu tố tự nhiên nào đóng vai trò tạo điều kiện thuận lợi hoặc gây trở ngại cho sự cư trú của con người?
+A. Khí hậu, nguồn nước, địa hình và đất đai.
+B. Khoáng sản kim loại màu trong lòng đất sâu.
+C. Các trận động đất trên đại dương.
+D. Sự biến thiên từ trường Trái Đất.
+Đáp án: A
+Giải thích: Khí hậu ấm áp, địa hình bằng phẳng, nguồn nước dồi dào và đất màu mỡ là điều kiện tự nhiên thuận lợi thu hút dân cư.
+---
+Câu 27: Hiện tượng di cư quốc tế (người lao động di chuyển từ nước này sang nước khác) có tác động gì đến quốc gia chuyển đến?
+A. Bổ sung lực lượng lao động, giảm chi phí đào tạo nhưng có thể gây áp lực xã hội.
+B. Giảm bớt tình trạng thất nghiệp.
+C. Làm giảm tỉ lệ đô thị hóa.
+D. Làm cạn kiệt tài nguyên khoáng sản.
+Đáp án: A
+Giải thích: Nước nhập cư được bổ sung lao động trẻ, nhưng chịu áp lực về quản lý đô thị, nhà ở và an ninh xã hội.
+---
+Câu 28: Chỉ số HDI là viết tắt của cụm từ tiếng Anh nào sau đây dùng để đánh giá sự phát triển con người?
+A. Human Development Index.
+B. High Domestic Income.
+C. Human Diversity Integration.
+D. Health Data Information.
+Đáp án: A
+Giải thích: HDI (Human Development Index) là Chỉ số phát triển con người (đánh giá qua sức khỏe, giáo dục và thu nhập).
+---
+Câu 29: Thành phố có số dân từ bao nhiêu người trở lên thì được gọi là "Siêu đô thị" (Megacity)?
+A. Từ 1 triệu người.
+B. Từ 5 triệu người.
+C. Từ 10 triệu người trở lên.
+D. Từ 50 triệu người.
+Đáp án: C
+Giải thích: Theo quy ước Liên Hợp Quốc, siêu đô thị là đô thị có từ 10 triệu dân trở lên (như Tô-ky-ô, Niu Yooc, Thượng Hải).
+---
+Câu 30: Để giải quyết bài toán việc làm và nâng cao chất lượng cuộc sống cho người dân ở các nước đang phát triển, giải pháp cốt lõi về dân số là:
+A. Tăng cường xuất khẩu thô khoáng sản.
+B. Kế hoạch hóa gia đình, phân bố lại lao động và đẩy mạnh phát triển kinh tế - giáo dục.
+C. Ngăn cản hoàn toàn việc mở rộng các đô thị.
+D. Khuyến khích mỗi gia đình sinh trên 4 con.
+Đáp án: B
+Giải thích: Thực hiện chính sách dân số hợp lý kết hợp đào tạo nghề và phát triển kinh tế là giải pháp căn bản nhất.
+---
+
+[PHẦN 2: TRẮC NGHIỆM ĐÚNG SAI]
+Câu 1: Gia tăng dân số và cơ cấu dân số thế giới
+Thông tin: Dân số thế giới tăng liên tục và có sự biến động cơ cấu giữa các nhóm nước.
+a) Gia tăng dân số tự nhiên bằng tỉ suất sinh thô trừ đi tỉ suất tử thô.
+Đáp án a: Đúng
+Giải thích a: Đúng, đây là công thức tính gia tăng tự nhiên (S - T).
+b) Tỉ suất gia tăng dân số tự nhiên ở các nước đang phát triển hiện nay nhìn chung thấp hơn các nước phát triển.
+Đáp án b: Sai
+Giải thích b: Sai, các nước đang phát triển có tỉ suất gia tăng tự nhiên cao hơn nhiều so với các nước phát triển.
+c) Cơ cấu dân số theo độ tuổi phản ánh khả năng cung cấp nguồn lao động của một quốc gia.
+Đáp án c: Đúng
+Giải thích c: Đúng, nhóm 15-64 tuổi quyết định quy mô nguồn lao động.
+d) Các nước có cơ cấu dân số già chịu áp lực lớn về chi phí phúc lợi xã hội và chăm sóc y tế cho người cao tuổi.
+Đáp án d: Đúng
+Giải thích d: Đúng, dân số già làm tăng ngân sách hưu trí và y tế.
+---
+Câu 2: Phân bố dân cư trên thế giới
+Thông tin: Dân cư thế giới phân bố rất không đều giữa các khu vực địa lí.
+a) Dân cư tập trung đông đúc ở các vùng đồng bằng ven biển và lưu vực sông lớn.
+Đáp án a: Đúng
+Giải thích a: Đúng, địa hình bằng phẳng, nước ngọt và giao thông thuận lợi thu hút dân cư.
+b) Các hoang mạc và vùng cực lạnh giá có mật độ dân số rất thấp do điều kiện tự nhiên khắc nghiệt.
+Đáp án b: Đúng
+Giải thích b: Đúng, khí hậu quá khô hạn hoặc quá lạnh cản trở sinh hoạt và sản xuất.
+c) Trình độ phát triển kinh tế không ảnh hưởng đến sự phân bố dân cư.
+Đáp án c: Sai
+Giải thích c: Sai, trình độ phát triển kinh tế là nhân tố quyết định sự phân bố dân cư.
+d) Châu Á là châu lục đông dân nhất thế giới, chiếm hơn một nửa dân số toàn cầu.
+Đáp án d: Đúng
+Giải thích d: Đúng, Châu Á chiếm khoảng 60% dân số thế giới.
+---
+Câu 3: Đô thị hóa và tác động đến phát triển kinh tế - xã hội
+Thông tin: Đô thị hóa là xu hướng tất yếu của văn minh nhân loại.
+a) Tỉ lệ dân đô thị toàn thế giới đang có xu hướng tăng nhanh liên tục.
+Đáp án a: Đúng
+Giải thích a: Đúng, đô thị hóa gắn liền với công nghiệp hóa và dịch vụ.
+b) Đô thị hóa tự phát ở các nước đang phát triển không gây ra hậu quả tiêu cực nào.
+Đáp án b: Sai
+Giải thích b: Sai, đô thị hóa tự phát gây thất nghiệp, ô nhiễm, khu ổ chuột và quá tải hạ tầng.
+c) Đô thị hóa thúc đẩy chuyển dịch cơ cấu kinh tế theo hướng hiện đại.
+Đáp án c: Đúng
+Giải thích c: Đúng, làm tăng tỉ trọng công nghiệp và dịch vụ.
+d) Lối sống đô thị chỉ tồn tại trong phạm vi ranh giới hành chính của các thành phố.
+Đáp án d: Sai
+Giải thích d: Sai, lối sống đô thị lan tỏa rộng rãi về cả vùng nông thôn nhờ truyền thông.
+---
+Câu 4: Cơ cấu xã hội và lao động của dân số
+Thông tin: Trình độ văn hóa và cơ cấu lao động phản ánh chất lượng nguồn nhân lực.
+a) Cơ cấu lao động theo ngành phản ánh trình độ phát triển kinh tế - xã hội của một quốc gia.
+Đáp án a: Đúng
+Giải thích a: Đúng, nước phát triển có tỉ lệ lao động dịch vụ cao, nước đang phát triển nông nghiệp cao.
+b) Tỉ lệ người biết chữ là thước đo quan trọng đánh giá cơ cấu trình độ văn hóa của dân số.
+Đáp án b: Đúng
+Giải thích b: Đúng, tỉ lệ biết chữ và số năm đi học trung bình phản ánh chất lượng dân số.
+c) Lao động thuộc nhóm ngành Dịch vụ thuộc Khu vực I trong phân loại kinh tế.
+Đáp án c: Sai
+Giải thích c: Sai, Dịch vụ thuộc Khu vực III (Khu vực I là nông - lâm - thủy sản).
+d) Nguồn lao động dồi dào là lợi thế lớn để thu hút đầu tư nước ngoài ở các nước đang phát triển.
+Đáp án d: Đúng
+Giải thích d: Đúng, lao động dồi dào giá rẻ thu hút các ngành thâm dụng lao động.
+---
+Câu 5: Cơ cấu dân số theo giới tính và thách thức
+Thông tin: Mất cân bằng giới tính khi sinh đang là vấn đề nhạy cảm ở nhiều quốc gia.
+a) Tỉ số giới tính khi sinh tự nhiên bình thường khoảng 105 bé trai / 100 bé gái.
+Đáp án a: Đúng
+Giải thích a: Đúng, tỉ lệ sinh học tự nhiên là khoảng 104 - 106 trai / 100 gái.
+b) Lựa chọn giới tính thai nhi là nguyên nhân chính gây mất cân bằng giới tính ở một số nước Châu Á.
+Đáp án b: Đúng
+Giải thích b: Đúng, do định kiến giới và công nghệ chẩn đoán giới tính sớm.
+c) Mất cân bằng giới tính không gây ảnh hưởng gì đến hôn nhân và gia đình trong tương lai.
+Đáp án c: Sai
+Giải thích c: Sai, gây thừa nam thiếu nữ, khó khăn trong kết hôn và bất ổn xã hội.
+d) Bình đẳng giới là giải pháp căn bản để giải quyết tình trạng mất cân bằng giới tính khi sinh.
+Đáp án d: Đúng
+Giải thích d: Đúng, nâng cao vị thế phụ nữ giúp xóa bỏ tư tưởng trọng nam khinh nữ.
+---
+
+[PHẦN 3: CÂU HỎI TRẢ LỜI NGẮN]
+Câu 1: Năm 2020, một quốc gia A có tỉ suất sinh thô là 19‰ và tỉ suất tử thô là 7‰. Hỏi tỉ suất gia tăng dân số tự nhiên của quốc gia A trong năm đó là bao nhiêu phần trăm (%) (chỉ điền số thập phân, ví dụ: 1.2)?
+Đáp án: 1.2
+Giải thích: Gia tăng tự nhiên = (19 - 7) / 10 = 1,2%.
+---
+Câu 2: Siêu đô thị (Megacity) được quy ước là các thành phố tập trung từ bao nhiêu triệu dân trở lên (chỉ điền số nguyên)?
+Đáp án: 10
+Giải thích: Siêu đô thị là đô thị có quy mô từ 10 triệu dân trở lên.
+---
+Câu 3: Trong Chương 8 "Địa lí dân cư" Sách giáo khoa Địa lí 10 (Bộ Kết nối tri thức với cuộc sống), bao gồm tất cả bao nhiêu bài học (kể từ Bài 19 đến Bài 20)?
+Đáp án: 2
+Giải thích: Chương 8 gồm 2 bài học: Bài 19 và Bài 20.
+---

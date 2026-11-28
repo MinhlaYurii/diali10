@@ -1,0 +1,332 @@
+[PHẦN 1: TRẮC NGHIỆM NHIỀU LỰA CHỌN]
+Câu 1: Ngành dịch vụ thuộc Khu vực III của nền kinh tế có đặc điểm sản xuất nổi bật nào sau đây?
+A. Trực tiếp làm thay đổi vật chất của tự nhiên tạo ra sản phẩm hữu hình.
+B. Cung cấp các sản phẩm phi vật chất (vô hình) phục vụ nhu cầu sản xuất và đời sống con người.
+C. Sử dụng đất đai làm tư liệu sản xuất chính.
+D. Phụ thuộc hoàn toàn vào chu kì sinh trưởng của cây trồng.
+Đáp án: B
+Giải thích: Ngành dịch vụ không trực tiếp tạo ra sản phẩm vật chất hữu hình mà cung cấp các dịch vụ vô hình phục vụ sản xuất và sinh hoạt.
+---
+Câu 2: Dựa vào chức năng và đối tượng phục vụ, ngành dịch vụ được chia thành 3 nhóm ngành chính nào?
+A. Dịch vụ kinh doanh, Dịch vụ tiêu dùng và Dịch vụ công.
+B. Dịch vụ đường bộ, Dịch vụ đường sắt và Dịch vụ đường sông.
+C. Dịch vụ nội địa, Dịch vụ quốc tế và Dịch vụ viễn thông.
+D. Dịch vụ truyền thống và Dịch vụ công nghệ cao.
+Đáp án: A
+Giải thích: Ngành dịch vụ bao gồm 3 nhóm chính: Dịch vụ kinh doanh (tài chính, vận tải, thương mại), Dịch vụ tiêu dùng (y tế, giáo dục, du lịch) và Dịch vụ công (hành chính).
+---
+Câu 3: Nhân tố kinh tế - xã hội nào giữ vai trò quyết định nhất đến sức mua, quy mô và sự phát triển của ngành dịch vụ?
+A. Trình độ phát triển kinh tế và mức sống (thu nhập) của dân cư.
+B. Mật độ sông ngòi nội địa.
+C. Trữ lượng khoáng sản kim loại.
+D. Số lượng các dải núi cao.
+Đáp án: A
+Giải thích: Kinh tế phát triển và thu nhập người dân cao làm gia tăng nhu cầu sử dụng các dịch vụ chất lượng cao (du lịch, tài chính, giải trí).
+---
+Câu 4: Ngành giao thông vận tải có vai trò quan trọng như thế nào đối với nền kinh tế?
+A. Vận chuyển nguyên nhiên liệu đến nơi sản xuất và đưa sản phẩm đến thị trường tiêu thụ, kết nối các vùng kinh tế.
+B. Trực tiếp chế tạo ra ô tô và tàu hỏa.
+C. Trồng cây xanh dọc các tuyến đường.
+D. Cung cấp nước ngọt cho các đô thị.
+Đáp án: A
+Giải thích: Giao thông vận tải đóng vai trò "mạch máu" nối liền sản xuất với tiêu thụ và kết nối các vùng lãnh thổ.
+---
+Câu 5: Chỉ tiêu nào sau đây dùng để đánh giá khối lượng công việc của ngành giao thông vận tải?
+A. Khối lượng vận chuyển (số lượt khách, số tấn hàng hóa) và Khối lượng luân chuyển (tấn.km, khách.km).
+B. Tốc độ quay của bánh xe.
+C. Số lượng tài xế có bằng lái.
+D. Chiều dài của các đường hầm xuyên núi.
+Đáp án: A
+Giải thích: Khối lượng vận chuyển (tấn/khách) và Khối lượng luân chuyển (= Khối lượng vận chuyển x Cự ly vận chuyển) là 2 chỉ tiêu cơ bản.
+---
+Câu 6: Loại hình giao thông vận tải nào có ưu điểm tiện lợi, tính cơ động cao, dễ kết nối với các phương tiện khác và giao hàng tận nơi?
+A. Đường ô tô (đường bộ).
+B. Đường sắt.
+C. Đường sông, hồ.
+D. Đường hàng không.
+Đáp án: A
+Giải thích: Đường ô tô có tính cơ động cao nhất, tiếp cận trực tiếp kho bãi ("giao hàng từ cửa đến cửa").
+---
+Câu 7: Loại hình giao thông vận tải nào thích hợp nhất để vận chuyển các hàng hóa nặng, kềnh sàng trên cự ly dài với giá thành rẻ và độ an toàn cao?
+A. Đường sắt và Đường biển.
+B. Đường hàng không.
+C. Đường ống.
+D. Xe tải đường bộ.
+Đáp án: A
+Giải thích: Đường sắt (lục địa) và Đường biển (quốc tế) có khả năng chở khối lượng siêu lớn, kềnh càng với chi phí rẻ.
+---
+Câu 8: Loại hình giao thông vận tải có tốc độ nhanh nhất, hiệu quả nhất cho vận chuyển hành khách quốc tế cự ly xa nhưng chi phí cao là:
+A. Đường hàng không.
+B. Đường ô tô cao tốc.
+C. Đường sông ngòi.
+D. Đường ống ngầm.
+Đáp án: A
+Giải thích: Vận tải hàng không vượt trội về tốc độ và thời gian di chuyển xuyên lục địa, nhưng cước phí đắt nhất.
+---
+Câu 9: Ngành giao thông vận tải đường ống chuyên dùng để vận chuyển loại hàng hóa đặc thù nào?
+A. Chất lỏng và chất khí (như dầu mỏ, khí tự nhiên, nước).
+B. Hàng dệt may đóng thùng.
+C. Hành khách du lịch.
+D. Nông sản tươi sống.
+Đáp án: A
+Giải thích: Đường ống vận chuyển liên tục dầu mỏ, khí đốt và chất lỏng với chi phí vận hành rất rẻ.
+---
+Câu 10: Ngành bưu chính viễn thông có vai trò cốt lõi nào trong thời đại số hóa hiện nay?
+A. Cung cấp dịch vụ chuyển phát thư từ/bưu phẩm và truyền tải thông tin, dữ liệu kết nối toàn cầu qua mạng viễn thông.
+B. Trực tiếp sản xuất ra giấy in thư.
+C. Xây dựng các cây cầu vượt biển.
+D. Khai thác mỏ quặng đồng.
+Đáp án: A
+Giải thích: Bưu chính viễn thông đảm bảo giao lưu thông tin, chuyển phát bưu phẩm và là hạ tầng truyền dữ liệu internet cho nền kinh tế số.
+---
+Câu 11: Ngành du lịch được coi là ngành "công nghiệp không khói" vì lý do nào sau đây?
+A. Tạo ra doanh thu và ngoại tệ lớn, giải quyết việc làm mà không trực tiếp xả khói ô nhiễm như công nghiệp nặng.
+B. Du khách không được phép hút thuốc lá.
+C. Các điểm du lịch đều nằm ở vùng tuyết phủ.
+D. Du lịch không sử dụng điện năng.
+Đáp án: A
+Giải thích: Du lịch mang lại hiệu quả kinh tế cao, thu ngoại tệ và giải quyết việc làm nhờ khai thác giá trị cảnh quan và văn hóa.
+---
+Câu 12: Tài nguyên du lịch được chia thành hai nhóm chính nào?
+A. Tài nguyên du lịch tự nhiên (cảnh quan, khí hậu, bãi biển) và Tài nguyên du lịch văn hóa (di tích, lễ hội, ẩm thực).
+B. Tài nguyên rừng và Tài nguyên khoáng sản.
+C. Du lịch mạo hiểm và Du lịch nghỉ dưỡng.
+D. Khách sạn và Nhà hàng.
+Đáp án: A
+Giải thích: Tài nguyên du lịch gồm 2 nhóm: Tự nhiên (địa hình, bãi biển, hang động) và Nhân văn/Văn hóa (di tích lịch sử, di sản, lễ hội).
+---
+Câu 13: Các trung tâm du lịch lớn nhất thế giới (như Pháp, Tây Ban Nha, Hoa Kỳ, Ý, Trung Quốc) thu hút đông đảo du khách nhờ lợi thế:
+A. Tài nguyên du lịch phong phú, hạ tầng cơ sở hiện đại, dịch vụ chất lượng cao và giao thông thuận tiện.
+B. Giá vé du lịch miễn phí 100%.
+C. Cấm người dân địa phương tham gia giao thông.
+D. Không có quy định an ninh du lịch.
+Đáp án: A
+Giải thích: Hạ tầng khách sạn, giao thông hàng không hiện đại kết hợp với di sản văn hóa/tự nhiên nổi tiếng tạo nên sức hút du lịch lớn.
+---
+Câu 14: Ngành thương mại bao gồm hai hoạt động chính nào?
+A. Nội thương (trao đổi hàng hóa trong nước) và Ngoại thương (xuất nhập khẩu hàng hóa với nước ngoài).
+B. Bán buôn và Bán trả góp.
+C. Sản xuất nông nghiệp và Khai thác khoáng sản.
+D. Vận tải hành khách và Vận tải hàng hóa.
+Đáp án: A
+Giải thích: Thương mại gồm Nội thương (thị trường nội địa) và Ngoại thương (xuất khẩu và nhập khẩu).
+---
+Câu 15: Cán cân thương mại của một quốc gia được xác định bằng:
+A. Giá trị xuất khẩu trừ đi Giá trị nhập khẩu.
+B. Tổng thu nhập quốc dân GNI chia cho Dân số.
+C. Giá trị hàng hóa sản xuất trong nông nghiệp.
+D. Số lượng chợ truyền thống trên toàn quốc.
+Đáp án: A
+Giải thích: Cán cân thương mại = Giá trị xuất khẩu - Giá trị nhập khẩu. (Xuất > Nhập: Xuất siêu/Thặng dư; Xuất < Nhập: Nhập siêu/Thâm hụt).
+---
+Câu 16: Tổ chức Thương mại Thế giới là tổ chức quốc tế lớn nhất điều tiết các quy tắc thương mại toàn cầu, viết tắt là:
+A. WTO (World Trade Organization).
+B. WHO (World Health Organization).
+C. UNESCO.
+D. UNICEF.
+Đáp án: A
+Giải thích: WTO là viết tắt của World Trade Organization (Tổ chức Thương mại Thế giới).
+---
+Câu 17: Ngành tài chính - ngân hàng có vai trò "huyết mạch" trong nền kinh tế vì:
+A. Cung cấp các dịch vụ tín dụng, thanh toán, đầu tư, đảm bảo luôn chuyển nguồn vốn thông suốt cho sản xuất và tiêu dùng.
+B. Trực tiếp in ấn tiền mặt vô hạn.
+C. Thu thuế trực tiếp từ người dân.
+D. Sản xuất máy rút tiền tự động ATM.
+Đáp án: A
+Giải thích: Ngân hàng và tài chính huy động và điều tiết nguồn vốn, cung cấp hạ tầng thanh toán số cho mọi hoạt động kinh tế.
+---
+Câu 18: Các trung tâm tài chính lớn nhất thế giới hiện nay tập trung ở các thành phố hàng đầu nào?
+A. Niu Yooc (New York), Luân Đôn (London), Tô-ky-ô (Tokyo), Thượng Hải và Xinh-ga-po.
+B. Các thị trấn nhỏ ở vùng nông thôn.
+C. Vùng hoang mạc A-ta-ca-ma.
+D. Các đảo ven bờ Nam Cực.
+Đáp án: A
+Giải thích: New York, London, Tokyo, Singapore là các trung tâm tài chính toàn cầu nơi đặt trụ sở các ngân hàng và sàn chứng khoán lớn nhất.
+---
+Câu 19: Sự phát triển mạnh mẽ của Thương mại điện tử (E-commerce) và Thanh toán không dùng tiền mặt hiện nay do tác động của:
+A. Tiến bộ của công nghệ thông tin, mạng Internet và điện thoại thông minh.
+B. Sự suy giảm nguồn cung ứng xăng dầu.
+C. Việc tăng cước phí bưu chính truyền thống.
+D. Sự cấm đoán kinh doanh cửa hàng trực tiếp.
+Đáp án: A
+Giải thích: Thương mại điện tử (Shopee, Amazon) và ví điện tử phát triển bùng nổ nhờ hạ tầng internet, mạng 4G/5G và điện thoại thông minh.
+---
+Câu 20: Tác động tích cực của ngành dịch vụ đối với sự phát triển kinh tế - xã hội là:
+A. Tạo nhiều việc làm, tăng thu nhập, thúc đẩy các ngành sản xuất phát triển và nâng cao chất lượng cuộc sống.
+B. Làm giảm tốc độ đô thị hóa.
+C. Triệt tiêu nhu cầu đi lại của người dân.
+D. Làm gián đoạn giao thương quốc tế.
+Đáp án: A
+Giải thích: Dịch vụ đóng góp tỉ trọng cao vào GDP, giải quyết việc làm cho đa số lao động và đáp ứng văn minh đời sống.
+---
+Câu 21: Mật độ đường giao thông và mạng lưới dịch vụ thường tập trung cao nhất ở đâu?
+A. Các vùng đô thị đông dân và các vùng kinh tế phát triển năng động.
+B. Vùng núi cao hẻo lánh dốc đứng.
+C. Các vùng hoang mạc cát nóng.
+D. Vùng rừng đầm lầy ngập mặn.
+Đáp án: A
+Giải thích: Đô thị và vùng kinh tế phát triển có nhu cầu đi lại, giao thương và sử dụng dịch vụ cao nhất nên hạ tầng tập trung dày đặc.
+---
+Câu 22: Nhược điểm lớn nhất của giao thông đường biển là gì?
+A. Tốc độ di chuyển tương đối chậm và dễ bị ảnh hưởng bởi thiên tai bão biển, sự cố tràn dầu.
+B. Cước phí vận chuyển đắt nhất.
+C. Không thể chở được hàng siêu trường siêu trọng.
+D. Không kết nối được giữa các châu lục.
+Đáp án: A
+Giải thích: Đường biển di chuyển chậm, chịu rủi ro bão bùng và nguy cơ ô nhiễm sự cố tràn dầu trên đại dương.
+---
+Câu 23: Một xe tải chở 10 tấn hàng hóa đi trên quãng đường 200 km. Khối lượng luân chuyển hàng hóa của xe tải đó là bao nhiêu?
+A. 2.000 tấn.km.
+B. 20 tấn.km.
+C. 210 tấn.km.
+D. 200 tấn.
+Đáp án: A
+Giải thích: Khối lượng luân chuyển = Khối lượng vận chuyển x Cự ly = 10 tấn x 200 km = 2.000 tấn.km.
+---
+Câu 24: Kênh đào Xu-ê (Suez) nối Địa Trung Hải với Biển Đỏ có ý nghĩa chiến lược cực kỳ quan trọng đối với ngành vận tải biển vì:
+A. Rút ngắn quãng đường hàng hải giữa Châu Âu và Châu Á mà không phải đi vòng qua Châu Phi.
+B. Cho phép tàu hỏa chạy qua dưới đáy biển.
+C. Là nguồn cung cấp nước ngọt lớn nhất cho hoang mạc.
+D. Rút ngắn đường bay hàng không.
+Đáp án: A
+Giải thích: Kênh đào Xu-ê giúp tàu biển rút ngắn hàng ngàn hải lý giữa châu Âu và châu Á - Thái Bình Dương.
+---
+Câu 25: Sản phẩm của ngành giao thông vận tải là:
+A. Sự di chuyển vị trí của con người và hàng hóa từ nơi này đến nơi khác.
+B. Các phương tiện xe máy, ô tô mới xuất xưởng.
+C. Các con đường bê tông nhựa.
+D. Thẻ vé xe buýt bằng giấy.
+Đáp án: A
+Giải thích: Giao thông không tạo ra sản phẩm vật chất mới mà sản phẩm là "sự di chuyển vị trí" của khách và hàng.
+---
+Câu 26: Việc ứng dụng thẻ ngân hàng, mã QR Code và Mobile Banking trong thanh toán hàng ngày là ví dụ của:
+A. Dịch vụ tài chính - ngân hàng số hóa công nghệ cao.
+B. Hình thức thương mại tự túc thời kỳ cổ đại.
+C. Hoạt động khai thác khoáng sản tự do.
+D. Phương pháp giao thông đường thủy.
+Đáp án: A
+Giải thích: Thanh toán mã QR/Mobile Banking là ứng dụng chuyển đổi số trong ngành tài chính - ngân hàng.
+---
+Câu 27: Loại hình du lịch sinh thái (Eco-tourism) phát triển mạnh hiện nay hướng tới tôn chỉ nào?
+A. Trải nghiệm thiên nhiên hoang sơ, tôn trọng văn hóa bản địa và bảo vệ môi trường sinh thái.
+B. Xây dựng vô số bê tông hóa tại các rừng quốc gia.
+C. Săn bắt động vật hoang dã làm quà lưu niệm.
+D. Vứt rác thải bừa bãi tại các danh thắng.
+Đáp án: A
+Giải thích: Du lịch sinh thái gắn liền với bảo tồn thiên nhiên, tôn trọng văn hóa địa phương và phát triển bền vững.
+---
+Câu 28: Quốc gia Việt Nam chính thức gia nhập Tổ chức Thương mại Thế giới (WTO) vào năm nào?
+A. Năm 2007.
+B. Năm 1995.
+C. Năm 2000.
+D. Năm 2020.
+Đáp án: A
+Giải thích: Việt Nam trở thành thành viên thứ 150 của WTO vào ngày 11/01/2007.
+---
+Câu 29: Nhân tố nào sau đây quyết định sự ra đời của các loại hình dịch vụ mới (như gọi xe công nghệ, tư vấn trực tuyến, thanh toán điện tử)?
+A. Sự phát triển của Khoa học - Công nghệ và Internet.
+B. Độ dày của thạch quyển.
+C. Số lượng các loài động vật hoang dã.
+D. Tỉ lệ diện tích rừng trồng.
+Đáp án: A
+Giải thích: Khoa học công nghệ số sáng tạo ra vô số loại hình dịch vụ mới hiện đại phục vụ đời sống.
+---
+Câu 30: Để phát triển ngành dịch vụ Việt Nam ngang tầm khu vực và thế giới, hướng đi quan trọng là:
+A. Hiện đại hóa hạ tầng bưu chính - viễn thông - logistics, nâng cao chất lượng nguồn nhân lực và đẩy mạnh dịch vụ công nghệ cao.
+B. Ngừng giao thương với các nước lớn.
+C. Chỉ tập trung phát triển chợ truyền thống nông thôn.
+D. Cấm các ngân hàng sử dụng internet.
+Đáp án: A
+Giải thích: Đầu tư hạ tầng số, nâng cao kĩ năng nhân lực và phát triển dịch vụ giá trị gia tăng cao giúp dịch vụ bứt phá.
+---
+
+[PHẦN 2: TRẮC NGHIỆM ĐÚNG SAI]
+Câu 1: Cơ cấu và vai trò của ngành dịch vụ
+Thông tin: Dịch vụ là khu vực kinh tế ngày càng chiếm tỉ trọng cao trong GDP toàn cầu.
+a) Ngành dịch vụ không trực tiếp sản xuất ra sản phẩm vật chất hữu hình.
+Đáp án a: Đúng
+Giải thích a: Đúng, dịch vụ cung cấp các sản phẩm phi vật chất (vô hình).
+b) Trình độ phát triển kinh tế cao kéo theo sự gia tăng tỉ trọng ngành dịch vụ.
+Đáp án b: Đúng
+Giải thích b: Đúng, kinh tế phát triển làm tăng nhu cầu dịch vụ chất lượng cao.
+c) Dịch vụ công bao gồm các hoạt động hành chính công, y tế, giáo dục do Nhà nước điều hành.
+Đáp án c: Đúng
+Giải thích c: Đúng, phục vụ lợi ích chung của toàn xã hội.
+d) Các nước đang phát triển luôn có tỉ trọng dịch vụ cao hơn các nước phát triển.
+Đáp án d: Sai
+Giải thích d: Sai, các nước phát triển có tỉ trọng dịch vụ rất cao (70-80%), nước đang phát triển thấp hơn.
+---
+Câu 2: Ngành giao thông vận tải
+Thông tin: Giao thông vận tải là mạch máu kết nối các ngành kinh tế và vùng lãnh thổ.
+a) Đường ô tô có tính cơ động cao nhất và khả năng giao hàng tận nơi.
+Đáp án a: Đúng
+Giải thích a: Đúng, ô tô di chuyển linh hoạt trên nhiều dạng địa hình.
+b) Đường biển đảm nhiệm phần lớn khối lượng luân chuyển hàng hóa quốc tế.
+Đáp án b: Đúng
+Giải thích b: Đúng, đường biển vận chuyển hàng siêu trọng cước phí rẻ giữa các châu lục.
+c) Vận tải hàng không thích hợp nhất để chở than đá và quặng sắt cự ly ngắn.
+Đáp án c: Sai
+Giải thích c: Sai, hàng không chi phí rất đắt, chỉ chở khách hoặc hàng nhẹ có giá trị cao.
+d) Sự phát triển giao thông đường ống gắn liền với ngành công nghiệp khai thác dầu khí.
+Đáp án d: Đúng
+Giải thích d: Đúng, đường ống vận chuyển liên tục dầu mỏ và khí đốt từ mỏ về nhà máy/cảng.
+---
+Câu 3: Ngành du lịch và tài nguyên du lịch
+Thông tin: Du lịch là ngành kinh tế tổng hợp mang lại hiệu quả cao.
+a) Du lịch tạo nguồn thu ngoại tệ lớn và thúc đẩy nhiều ngành kinh tế liên quan phát triển.
+Đáp án a: Đúng
+Giải thích a: Đúng, du lịch thúc đẩy giao thông, nhà hàng, khách sạn, thủ công mỹ nghệ.
+b) Tài nguyên du lịch tự nhiên bao gồm các di tích lịch sử và lễ hội truyền thống.
+Đáp án b: Sai
+Giải thích b: Sai, di tích và lễ hội thuộc tài nguyên du lịch VĂN HÓA (nhân văn).
+c) Du lịch sinh thái hướng tới việc bảo vệ môi trường và tôn trọng văn hóa bản địa.
+Đáp án c: Đúng
+Giải thích c: Đúng, du lịch sinh thái đảm bảo phát triển bền vững.
+d) Bùng nổ du lịch quá tải có thể làm ô nhiễm môi trường và suy thoái di sản.
+Đáp án d: Đúng
+Giải thích d: Đúng, lượng khách vượt sức chứa gây ô nhiễm rác thải và hư hại di tích.
+---
+Câu 4: Ngành thương mại và tài chính - ngân hàng
+Thông tin: Thương mại và tài chính là cầu nối lưu thông hàng hóa và nguồn vốn.
+a) Ngoại thương là hoạt động trao đổi hàng hóa và dịch vụ giữa các quốc gia.
+Đáp án a: Đúng
+Giải thích a: Đúng, bao gồm hoạt động xuất khẩu và nhập khẩu.
+b) Cán cân thương mại xuất siêu khi giá trị nhập khẩu lớn hơn giá trị xuất khẩu.
+Đáp án b: Sai
+Giải thích b: Sai, Xuất > Nhập là Xuất siêu; Nhập > Xuất là Nhập siêu.
+c) Tổ chức Thương mại Thế giới (WTO) thúc đẩy tự do hóa thương mại toàn cầu.
+Đáp án c: Đúng
+Giải thích c: Đúng, WTO dỡ bỏ rào cản thuế quan giữa các thành viên.
+d) Thương mại điện tử và thanh toán số giúp tiết kiệm thời gian và chi phí giao dịch.
+Đáp án d: Đúng
+Giải thích d: Đúng, giao dịch trực tuyến 24/7 tiện lợi và nhanh chóng.
+---
+Câu 5: Ngành bưu chính viễn thông trong kỉ nguyên số
+Thông tin: Viễn thông là hạ tầng kĩ thuật quan trọng của nền kinh tế số.
+a) Mạng Internet và viễn thông di động kết nối thông tin toàn cầu theo thời gian thực.
+Đáp án a: Đúng
+Giải thích a: Đúng, truyền tải dữ liệu tức thời xuyên biên giới.
+b) Phát triển bưu chính viễn thông hoàn toàn không phụ thuộc vào khoa học - công nghệ.
+Đáp án b: Sai
+Giải thích b: Sai, viễn thông dựa hoàn toàn vào tiến bộ công nghệ điện tử viễn thông.
+c) Bưu chính hiện đại chuyển hướng mạnh mẽ sang dịch vụ chuyển phát nhanh cho thương mại điện tử.
+Đáp án c: Đúng
+Giải thích c: Đúng, bưu chính gắn liền với giao hàng chặng cuối cho mua sắm online.
+d) An toàn thông tin mạng và bảo vệ dữ liệu cá nhân là thách thức lớn của ngành viễn thông.
+Đáp án d: Đúng
+Giải thích d: Đúng, ngăn chặn tội phạm mạng và rò rỉ dữ liệu người dùng.
+---
+
+[PHẦN 3: CÂU HỎI TRẢ LỜI NGẮN]
+Câu 1: Tên viết tắt tiếng Anh của Tổ chức Thương mại Thế giới gồm bao nhiêu chữ cái (chỉ điền số nguyên, ví dụ: 3)?
+Đáp án: 3
+Giải thích: WTO gồm 3 chữ cái.
+---
+Câu 2: Việt Nam chính thức trở thành thành viên của Tổ chức Thương mại Thế giới (WTO) vào năm nào (chỉ điền số năm 4 chữ số, ví dụ: 2007)?
+Đáp án: 2007
+Giải thích: Việt Nam gia nhập WTO năm 2007.
+---
+Câu 3: Trong Chương 12 "Địa lí ngành dịch vụ" Sách giáo khoa Địa lí 10 (Bộ Kết nối tri thức với cuộc sống), bao gồm tất cả bao nhiêu bài học (kể từ Bài 33 đến Bài 38)?
+Đáp án: 6
+Giải thích: Chương 12 gồm 6 bài học: Bài 33, 34, 35, 36, 37 và 38.
+---

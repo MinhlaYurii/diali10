@@ -1,0 +1,332 @@
+[PHẦN 1: TRẮC NGHIỆM NHIỀU LỰA CHỌN]
+Câu 1: Vai trò chủ đạo của ngành công nghiệp đối với nền kinh tế quốc dân thể hiện ở điểm nào sau đây?
+A. Cung cấp tư liệu sản xuất và trang thiết bị hiện đại cho tất cả các ngành kinh tế khác.
+B. Cung cấp đất đai canh tác cho nông nghiệp.
+C. Trực tiếp tạo ra các sản phẩm nông sản tươi sống.
+D. Thay thế hoàn toàn hoạt động của ngành dịch vụ.
+Đáp án: A
+Giải thích: Công nghiệp cung cấp máy móc, thiết bị, nhiên liệu và tư liệu sản xuất cho toàn bộ nền kinh tế (nông nghiệp, giao thông, xây dựng).
+---
+Câu 2: Sản xuất công nghiệp có đặc điểm nổi bật nào khác biệt cơ bản với sản xuất nông nghiệp?
+A. Bao gồm hai giai đoạn sản xuất có tính chất tập trung cao, ít phụ thuộc vào điều kiện tự nhiên.
+B. Phụ thuộc hoàn toàn vào tính mùa vụ của khí hậu.
+C. Tư liệu sản xuất chủ yếu là đất trồng.
+D. Đối tượng sản xuất là các sinh vật sống.
+Đáp án: A
+Giải thích: Sản xuất công nghiệp gồm 2 giai đoạn (Tác động vào đối tượng tự nhiên -> Chế biến) có tính tập trung cao, tính chất dây chuyền và ít chịu tác động mùa vụ.
+---
+Câu 3: Dựa vào tính chất tác động đến đối tượng lao động, công nghiệp được chia thành hai nhóm ngành chính nào?
+A. Công nghiệp khai thác và Công nghiệp chế biến.
+B. Công nghiệp nặng và Công nghiệp nhẹ.
+C. Công nghiệp truyền thống và Công nghiệp hiện đại.
+D. Công nghiệp địa phương và Công nghiệp trung ương.
+Đáp án: A
+Giải thích: Dựa vào tính chất tác động, công nghiệp chia thành: Công nghiệp khai thác (than, dầu, quặng) và Công nghiệp chế biến (chế tạo, dệt, thực phẩm).
+---
+Câu 4: Nhân tố tự nhiên nào sau đây ảnh hưởng trực tiếp đến việc lựa chọn cơ cấu ngành và sự phân bố các cơ sở công nghiệp?
+A. Khoáng sản (trữ lượng, chủng loại, chất lượng và sự phân bố).
+B. Lượng mưa trung bình theo mùa.
+C. Độ phì của tầng đất mặt.
+D. Mạng lưới sông ngòi nội địa.
+Đáp án: A
+Giải thích: Tài nguyên khoáng sản chi phối chi phí khai thác, cơ cấu ngành công nghiệp (năng lượng, luyện kim) và vị trí đặt nhà máy.
+---
+Câu 5: Nhân tố kinh tế - xã hội nào giữ vai trò quyết định đến sự phát triển và phân bố công nghiệp hiện đại?
+A. Dân cư - nguồn lao động, thị trường, tiến bộ khoa học - công nghệ và cơ sở hạ tầng.
+B. Độ dốc địa hình sườn núi.
+C. Hướng gió mùa theo chu kì năm.
+D. Các dòng hải lưu ven bờ.
+Đáp án: A
+Giải thích: Dân cư - lao động (số lượng, kĩ năng), khoa học công nghệ, thị trường và hạ tầng quyết định tốc độ và trình độ công nghiệp hóa.
+---
+Câu 6: Ngành công nghiệp khai thác than có vai trò quan trọng như thế nào đối với nền kinh tế?
+A. Cung cấp nhiên liệu truyền thống cho các nhà máy nhiệt điện, luyện kim và hóa chất.
+B. Cung cấp chất dinh dưỡng cho đất trồng.
+C. Trực tiếp chế tạo vi mạch bán dẫn.
+D. Cung cấp nguồn protein thực phẩm.
+Đáp án: A
+Giải thích: Than đá là nguồn năng lượng truyền thống quan trọng làm nhiên liệu nhiệt điện, luyện kim (than cốc) và hóa chất.
+---
+Câu 7: Ngành công nghiệp điện lực được coi là ngành đi trước một bước trong quá trình công nghiệp hóa vì sao?
+A. Điện là cơ sở năng lượng không thể thiếu để vận hành máy móc, tự động hóa và phát triển mọi ngành kinh tế.
+B. Điện là sản phẩm tiêu dùng trực tiếp của nông dân.
+C. Sản xuất điện không tốn chi phí đầu tư.
+D. Điện có thể tích trữ vô hạn mà không cần đường dây truyền tải.
+Đáp án: A
+Giải thích: Năng lượng điện là động lực cơ bản chạy máy móc, hạ tầng viễn thông và chiếu sáng, bắt buộc phải đi trước một bước.
+---
+Câu 8: Ngành công nghiệp điện tử - tin học được đánh giá là ngành công nghiệp mũi nhọn của thế giới hiện đại vì:
+A. Tạo ra các sản phẩm công nghệ cao, ít gây ô nhiễm môi trường, hàm lượng trí tuệ lớn và thúc đẩy hiện đại hóa.
+B. Đòi hỏi diện tích nhà xưởng rộng lớn hàng ngàn ha.
+C. Sử dụng nguyên liệu khối lượng rất nặng như quặng sắt.
+D. Phụ thuộc hoàn toàn vào nguồn nước sông.
+Đáp án: A
+Giải thích: Điện tử - tin học (máy tính, bán dẫn, viễn thông) có giá trị gia tăng cực cao, tiết kiệm nguyên liệu và là thước đo trình độ khoa học.
+---
+Câu 9: Ngành công nghiệp sản xuất hàng tiêu dùng (dệt - may, da - giày) có đặc điểm sản xuất nào sau đây?
+A. Đòi hỏi vốn đầu tư ban đầu ít, thời gian xây dựng nhanh, sử dụng nhiều lao động và quay vòng vốn nhanh.
+B. Yêu cầu nguồn lao động trình độ tiến sĩ.
+C. Gây ô nhiễm chất phóng xạ cực nặng.
+D. Chỉ phân bố gần các mỏ than đá.
+Đáp án: A
+Giải thích: Công nghiệp nhẹ / sản xuất hàng tiêu dùng tốn ít vốn, hoàn vốn nhanh, tận dụng lao động phổ thông và giải quyết việc làm tốt.
+---
+Câu 10: Ngành công nghiệp thực phẩm phân bố rộng rãi ở hầu hết các quốc gia trên thế giới chủ yếu do:
+A. Nguồn nguyên liệu từ nông nghiệp phong phú và nhu cầu tiêu thụ hàng ngày của người dân ở mọi nơi.
+B. Yêu cầu kĩ thuật phức tạp bậc nhất.
+C. Tất cả các nước đều có trữ lượng dầu mỏ lớn.
+D. Sự cấm đoán của các hiệp định thương mại.
+Đáp án: A
+Giải thích: Công nghiệp thực phẩm xử lý nông sản cung cấp thức ăn nước uống hàng ngày nên bám theo vùng nguyên liệu và thị trường tiêu thụ.
+---
+Câu 11: Mức độ tập trung công nghiệp đơn giản nhất, thường chỉ gồm 1 - 2 xí nghiệp nằm gần vùng nguyên liệu/nhiên liệu và không có dân cư sinh sống riêng là hình thức:
+A. Điểm công nghiệp.
+B. Khu công nghiệp tập trung.
+C. Trung tâm công nghiệp.
+D. Vùng công nghiệp.
+Đáp án: A
+Giải thích: Điểm công nghiệp là hình thức đơn giản nhất, gồm 1 - 2 xí nghiệp đồng nhất với một điểm dân cư.
+---
+Câu 12: Hình thức tổ chức lãnh thổ công nghiệp "Khu công nghiệp" (Khu chế xuất/Khu công nghệ cao) có đặc điểm nổi bật nào?
+A. Có ranh giới địa lí xác định, không có dân cư sinh sống, hạ tầng đồng bộ và có chế độ ưu đãi đầu tư riêng.
+B. Là vùng lãnh rộng lớn chiếm cả tỉnh.
+C. Chỉ sản xuất duy nhất một loại hàng hóa thủ công.
+D. Không cần kết nối giao thông.
+Đáp án: A
+Giải thích: Khu công nghiệp có ranh giới rõ ràng, hạ tầng kỹ thuật tốt, không có hộ gia đình cư trú và thu hút doanh nghiệp nhờ chính sách ưu đãi.
+---
+Câu 13: Hình thức "Trung tâm công nghiệp" có đặc điểm nào sau đây?
+A. Đô thị vừa và lớn, tích hợp nhiều điểm/khu công nghiệp với các xí nghiệp nòng cốt hạt nhân có mối liên hệ công nghệ.
+B. Nằm sâu trong rừng rậm không có đường đi.
+C. Chỉ bao gồm các hộ gia đình may mặc nhỏ lẻ.
+D. Do một cá nhân làm chủ toàn bộ.
+Đáp án: A
+Giải thích: Trung tâm công nghiệp gắn liền với các thành phố vừa và lớn, có sức lan tỏa kinh tế rộng và tích hợp nhiều xí nghiệp hạt nhân.
+---
+Câu 14: Tác động tiêu cực lớn nhất của sản xuất công nghiệp truyền thống đối với môi trường là gì?
+A. Xả thải khí nhà kính (CO2, SO2), nước thải hóa chất chưa xử lý gây ô nhiễm không khí, nước và đất.
+B. Làm gia tăng độ phì của đất.
+C. Làm giảm nồng độ khí CO2 toàn cầu.
+D. Làm gia tăng mực nước ngầm ngọt.
+Đáp án: A
+Giải thích: Công nghiệp đốt nhiên liệu hóa thạch xả bụi, khí độc và nước thải chứa kim loại nặng làm suy thoái môi trường nghiêm trọng.
+---
+Câu 15: Năng lượng tái tạo (năng lượng sạch) bao gồm các nguồn năng lượng nào sau đây?
+A. Năng lượng Mặt Trời, sức gió, thủy điện, địa nhiệt và năng lượng sóng biển/sinh học.
+B. Than đá, dầu mỏ và khí tự nhiên.
+C. Than bùn và củi gỗ tự nhiên.
+D. Khí CO2 nén.
+Đáp án: A
+Giải thích: Năng lượng tái tạo có khả năng tự bổ sung liên tục, không cạn kiệt và không phát thải khí nhà kính gây biến đổi khí hậu.
+---
+Câu 16: Việc các quốc gia chuyển dịch từ năng lượng hóa thạch sang phát triển năng lượng tái tạo nhằm mục đích cốt lõi nào?
+A. Đảm bảo an ninh năng lượng lâu dài và giảm phát thải khí nhà kính ứng phó biến đổi khí hậu.
+B. Làm cho máy móc chạy chậm lại.
+C. Cạn kiệt nhanh chóng nguồn nước biển.
+D. Tăng nguy cơ ô nhiễm không khí.
+Đáp án: A
+Giải thích: Chuyển đổi năng lượng xanh giúp bớt phụ thuộc nhiên liệu hóa thạch cạn kiệt và giảm ô nhiễm toàn cầu.
+---
+Câu 17: Nền "Công nghiệp xanh" (Green Industry) hướng tới các tiêu chí sản xuất nào?
+A. Tiết kiệm nguyên - năng lượng, ứng dụng công nghệ tuần hoàn, giảm thiểu xả thải và tái chế chất thải.
+B. Sử dụng tối đa than đá chất lượng thấp.
+C. Xả trực tiếp chất thải chưa qua xử lý ra sông biển.
+D. Ngừng hoàn toàn việc sản xuất hàng hóa.
+Đáp án: A
+Giải thích: Công nghiệp xanh tối ưu hóa quy trình, giảm tiêu hao tài nguyên và xử lý triệt để chất thải theo mô hình kinh tế tuần hoàn.
+---
+Câu 18: Các nước xuất khẩu dầu mỏ lớn nhất thế giới tập trung đông đúc ở khu vực địa lí nào?
+A. Khu vực Tây Nam Á (như Ai-rập Xê-út, I-ran, I-rắc, UAE) và Liên bang Nga, Hoa Kỳ.
+B. Vùng Nam Cực.
+C. Các quốc gia thuộc vùng Tây Âu.
+D. Các đảo quốc nhỏ ở Thái Bình Dương.
+Đáp án: A
+Giải thích: Tây Nam Á (Vịnh Péc-xích) sở hữu trữ lượng dầu mỏ lớn nhất thế giới và là trung tâm xuất khẩu dầu mỏ số 1.
+---
+Câu 19: Nguồn năng lượng nào sau đây đóng vai trò trụ cột trong sản xuất điện năng của thế giới hiện nay?
+A. Nhiệt điện (than, khí) và Thủy điện.
+B. Pin tiểu dùng một lần.
+C. Năng lượng từ thiên thạch.
+D. Năng lượng đốm Mặt Trời.
+Đáp án: A
+Giải thích: Nhiệt điện đốt nhiên liệu hóa thạch và Thủy điện chiếm tỉ trọng lớn nhất trong cơ cấu sản xuất điện toàn cầu.
+---
+Câu 20: Ngành công nghiệp dệt - may, da - giày thường phân bố ở các quốc gia đang phát triển (như Việt Nam, Băng-la-đét, Ấn Độ) do lợi thế cốt lõi nào?
+A. Nguồn lao động dồi dào, giá nhân công rẻ và thị trường tiêu thụ nội địa/xuất khẩu lớn.
+B. Trữ lượng quặng sắt lớn nhất.
+C. Trình độ tự động hóa rô-bốt cao nhất.
+D. Có nguồn năng lượng địa nhiệt dồi dào.
+Đáp án: A
+Giải thích: Dệt may - da giày là ngành thâm dụng lao động, cần chi phí nhân công thấp để tạo sức cạnh tranh về giá.
+---
+Câu 21: Yếu tố thị trường tiêu thụ có ảnh hưởng như thế nào đến công nghiệp?
+A. Quyết định cơ cấu sản phẩm, quy mô sản xuất và định hướng vị trí đặt nhà máy chế biến.
+B. Không có ảnh hưởng nào.
+C. Quyết định tuổi thọ của các lớp đá thạch quyển.
+D. Làm thay đổi hướng quay của Trái Đất.
+Đáp án: A
+Giải thích: Nhu cầu thị trường định hình loại sản phẩm cần sản xuất và thúc đẩy doanh nghiệp phân bố gần đô thị tiêu thụ.
+---
+Câu 22: Hiện tượng "Mưa axit" (do khí SO2 và NO2 từ nhà máy nhiệt điện, hóa chất tan vào nước mưa) gây ra tác hại gì?
+A. Làm chua đất, hủy hoại rừng cây, ăn mòn công trình kiến trúc và ô nhiễm nguồn nước.
+B. Nâng cao độ phì của đất trồng.
+C. Giúp cây trồng tăng trưởng nhanh gấp 2 lần.
+D. Làm cho nước sông trở nên ngọt hơn.
+Đáp án: A
+Giải thích: Mưa axit làm tàn phá hệ sinh thái rừng, hủy hoại nguồn nước ngọt và phá hủy các di tích công trình kim loại/đá.
+---
+Câu 23: Cuộc Cách mạng công nghiệp lần thứ tư (Cách mạng 4.0) nổi bật với sự ứng dụng của các công nghệ nào?
+A. Trí tuệ nhân tạo (AI), Internet kết nối vạn vật (IoT), Dữ liệu lớn (Big Data), Tự động hóa và Rô-bốt thông minh.
+B. Động cơ hơi nước chạy bằng than đá.
+C. Kĩ thuật thủ công dệt đay.
+D. Phương pháp cày gỗ truyền thống.
+Đáp án: A
+Giải thích: Cách mạng 4.0 tích hợp công nghệ số, AI, IoT, Big Data và tự động hóa thông minh vào mọi công đoạn sản xuất.
+---
+Câu 24: Việc phân bố các nhà máy thủy điện (như Thủy điện Sơn La, Hòa Bình) phụ thuộc chặt chẽ nhất vào nhân tố tự nhiên nào?
+A. Trữ lượng năng lượng dòng chảy sông ngòi (lưu lượng và độ dốc địa hình).
+B. Trữ lượng mỏ than đá.
+C. Độ mặn của nước biển.
+D. Số giờ nắng trong năm.
+Đáp án: A
+Giải thích: Thủy điện cần dòng sông có lưu lượng nước lớn và độ dốc cao để tạo ra thế năng quay tuabin điện.
+---
+Câu 25: Ngành công nghiệp cơ khí chế tạo có vai trò là "xương sống" của ngành công nghiệp vì lý do nào?
+A. Cung cấp máy móc, thiết bị, công cụ sản xuất và phương tiện vận tải cho toàn bộ nền kinh tế.
+B. Cung cấp vải vóc may mặc.
+C. Sản xuất ra các loại hóa mỹ phẩm.
+D. Cung cấp nguồn giống cây trồng.
+Đáp án: A
+Giải thích: Công nghiệp cơ khí chế tạo máy đảm bảo trang bị công cụ làm việc và phương tiện di chuyển cho xã hội.
+---
+Câu 26: Xu hướng phân bố công nghiệp thế giới hiện nay có sự chuyển dịch như thế nào?
+A. Hướng ra các vùng ven biển, gần cảng sông/biển quốc tế và các trung tâm khoa học - công nghệ.
+B. Rút sâu toàn bộ nhà máy vào hang động núi cao.
+C. Chỉ tập trung tại các vùng hoang mạc cực khô.
+D. Phân bố ngẫu nhiên không theo quy luật.
+Đáp án: A
+Giải thích: Phân bố công nghiệp hiện đại hướng ra biển (để nhập nguyên liệu và xuất khẩu hàng) và bám theo các công viên khoa học công nghệ.
+---
+Câu 27: Nguồn năng lượng hạt nhân (điện nguyên tử) có ưu điểm lớn nhất là gì nhưng cũng tiềm ẩn rủi ro nào?
+A. Sản xuất công suất cực lớn, ít phát thải khí nhà kính nhưng tiềm ẩn nguy cơ sự cố rò rỉ phóng xạ và chất thải nguy hại.
+B. Không tốn nhiên liệu u-ra-ni.
+C. Hoàn toàn an toàn tuyệt đối 100% không rủi ro.
+D. Dễ dàng chế tạo tại nhà bằng dụng cụ thủ công.
+Đáp án: A
+Giải thích: Điện hạt nhân rất sạch về phát thải CO2 nhưng rủi ro sự cố phóng xạ (như Fu-ku-shi-ma, Tơ-rơ-no-by) cực kỳ nghiêm trọng.
+---
+Câu 28: Để hạn chế ô nhiễm môi trường do chất thải công nghiệp dạng nhựa (plastic), giải pháp kinh tế tuần hoàn là:
+A. Tăng cường thu gom, phân loại, tái chế nhựa và thay thế bằng vật liệu sinh học tự phân hủy.
+B. Chôn lấp toàn bộ rác nhựa xuống lòng đất.
+C. Vứt toàn bộ rác nhựa ra đại dương.
+D. Đốt rác nhựa tự do ngoài không khí.
+Đáp án: A
+Giải thích: Tái chế rác thải nhựa và dùng vật liệu tự phân hủy giúp giảm thiểu rác thải nhựa đại dương và đất đai.
+---
+Câu 29: Nhóm quốc gia dẫn đầu thế giới về sản xuất và tiêu thụ điện năng bình quân đầu người cao nhất gồm:
+A. Các nước phát triển (Hoa Kỳ, Na Uy, Ca-na-da, Nhật Bản, các nước Bắc Âu).
+B. Các nước kém phát triển ở Nam Phi.
+C. Các quốc gia thuộc vùng Polynesia.
+D. Các vùng lãnh thổ chưa có lưới điện.
+Đáp án: A
+Giải thích: Các nước phát triển có quy mô công nghiệp hóa cao và mức sống đô thị cao nên tiêu thụ điện năng/người vượt trội.
+---
+Câu 30: Định hướng phát triển công nghiệp trong tương lai của Việt Nam nhằm đảm bảo tăng trưởng xanh là:
+A. Ưu tiên phát triển công nghiệp công nghệ cao, công nghiệp xanh, tiết kiệm năng lượng và nói không với dự án gây ô nhiễm.
+B. Nhập khẩu công nghệ lạc hậu xả thải lớn từ nước ngoài.
+C. Tăng cường đốt vĩnh viễn than đá sơ chế.
+D. Triệt tiêu toàn bộ các khu công nghiệp.
+Đáp án: A
+Giải thích: Chiến lược tăng trưởng xanh của Việt Nam thu hút đầu tư công nghệ cao, phát triển năng lượng tái tạo và giảm phát thải CO2.
+---
+
+[PHẦN 2: TRẮC NGHIỆM ĐÚNG SAI]
+Câu 1: Vai trò và đặc điểm của sản xuất công nghiệp
+Thông tin: Công nghiệp là ngành kinh tế đóng vai trò chủ đạo trong nền kinh tế quốc dân.
+a) Công nghiệp cung cấp tư liệu sản xuất và hàng tiêu dùng cho toàn bộ xã hội.
+Đáp án a: Đúng
+Giải thích a: Đúng, công nghiệp sản xuất máy móc, vật liệu và đồ dùng gia đình.
+b) Sản xuất công nghiệp có tính chất tập trung cao độ và không phụ thuộc vào mùa vụ.
+Đáp án b: Đúng
+Giải thích b: Đúng, dây chuyền máy móc vận hành liên tục không theo mùa.
+c) Công nghiệp không gây ra bất kỳ tác động tiêu cực nào đến môi trường sống.
+Đáp án c: Sai
+Giải thích c: Sai, xả thải công nghiệp là nguồn ô nhiễm không khí và nguồn nước hàng đầu.
+d) Tiến bộ khoa học công nghệ làm thay đổi mạnh mẽ cơ cấu và phân bố công nghiệp.
+Đáp án d: Đúng
+Giải thích d: Đúng, khoa học tạo ra ngành mới (điện tử, AI) và tối ưu hóa vị trí đặt nhà máy.
+---
+Câu 2: Các ngành công nghiệp trụ cột (Năng lượng và Điện tử)
+Thông tin: Công nghiệp năng lượng và điện tử - tin học là động cơ của nền kinh tế hiện đại.
+a) Than đá và dầu mỏ là các nguồn năng lượng hóa thạch có nguy cơ bị cạn kiệt.
+Đáp án a: Đúng
+Giải thích a: Đúng, tài nguyên khoáng sản thạch là hữu hạn không tái tạo.
+b) Ngành công nghiệp điện tử - tin học đòi hỏi không gian nhà xưởng rộng lớn và nguồn nguyên liệu nặng.
+Đáp án b: Sai
+Giải thích b: Sai, công nghiệp điện tử đòi hỏi lao động trình độ cao, tiêu tốn ít nguyên liệu nặng.
+c) Tây Nam Á là vùng giàu trữ lượng dầu mỏ hàng đầu thế giới.
+Đáp án c: Đúng
+Giải thích c: Đúng, chiếm hơn một nửa trữ lượng dầu mỏ thế giới.
+d) Sản xuất điện năng toàn cầu hiện nay đã hoàn toàn 100% sử dụng năng lượng tái tạo.
+Đáp án d: Sai
+Giải thích d: Sai, nhiệt điện đốt than/khí vẫn chiếm tỉ trọng lớn trong cơ cấu điện thế giới.
+---
+Câu 3: Các hình thức tổ chức lãnh thổ công nghiệp
+Thông tin: Tổ chức lãnh thổ công nghiệp giúp nâng cao hiệu quả sản xuất và thu hút đầu tư.
+a) Điểm công nghiệp là hình thức tổ chức lãnh thổ công nghiệp phức tạp nhất.
+Đáp án a: Sai
+Giải thích a: Sai, điểm công nghiệp là hình thức đơn giản nhất (chỉ gồm 1-2 xí nghiệp).
+b) Khu công nghiệp có ranh giới xác định, hạ tầng đồng bộ và không có dân cư sinh sống.
+Đáp án b: Đúng
+Giải thích b: Đúng, khu công nghiệp tập trung các xí nghiệp sản xuất chuyên biệt.
+c) Trung tâm công nghiệp gắn liền với các đô thị vừa và lớn có sức lan tỏa kinh tế rộng.
+Đáp án c: Đúng
+Giải thích c: Đúng, trung tâm công nghiệp bao gồm nhiều khu/điểm công nghiệp.
+d) Thu hút vốn đầu tư nước ngoài (FDI) là mục tiêu quan trọng của các khu công nghiệp ở các nước đang phát triển.
+Đáp án d: Đúng
+Giải thích d: Đúng, các khu công nghiệp giúp thu hút vốn, chuyển giao công nghệ và tạo việc làm.
+---
+Câu 4: Công nghiệp với môi trường và phát triển năng lượng tái tạo
+Thông tin: Phát triển năng lượng xanh là giải pháp cấp bách ứng phó biến đổi khí hậu.
+a) Đốt nhiên liệu hóa thạch trong sản xuất công nghiệp xả thải lớn khí nhà kính (CO2).
+Đáp án a: Đúng
+Giải thích a: Đúng, nguồn gốc chính gây hiệu ứng nhà kính và biến đổi khí hậu.
+b) Năng lượng Mặt Trời, sức gió và địa nhiệt là các nguồn năng lượng tái tạo sạch.
+Đáp án b: Đúng
+Giải thích b: Đúng, năng lượng tái tạo tự bổ sung và ít gây ô nhiễm.
+c) Chi phí đầu tư ban đầu cho các dự án điện gió và điện mặt trời thường rất rẻ.
+Đáp án c: Sai
+Giải thích c: Sai, chi phí công nghệ và thiết bị ban đầu của năng lượng tái tạo khá cao.
+d) Phát triển công nghiệp xanh góp phần thúc đẩy kinh tế tuần hoàn và giảm chất thải.
+Đáp án d: Đúng
+Giải thích d: Đúng, công nghiệp xanh tái chế rác thải và tiết kiệm tài nguyên.
+---
+Câu 5: Công nghiệp dệt - may, da - giày và thực phẩm
+Thông tin: Công nghiệp dệt may và thực phẩm đáp ứng nhu cầu thiết yếu hàng ngày của con người.
+a) Dệt - may là ngành công nghiệp sản xuất hàng tiêu dùng thâm dụng nhiều lao động.
+Đáp án a: Đúng
+Giải thích a: Đúng, cần nhiều công nhân may mặc phổ thông.
+b) Công nghiệp chế biến thực phẩm giúp nâng cao giá trị sản phẩm nông nghiệp.
+Đáp án b: Đúng
+Giải thích b: Đúng, chế biến giúp bảo quản và tăng giá trị xuất khẩu cho nông sản.
+c) Các nước phát triển là nơi sản xuất dệt may nhiều nhất thế giới nhờ giá nhân công rẻ.
+Đáp án c: Sai
+Giải thích c: Sai, dệt may tập trung ở các nước đang phát triển (Châu Á) nơi có giá nhân công rẻ.
+d) Ngành dệt may và da giày ngày càng chịu áp lực về tiêu chuẩn môi trường và lao động (sản xuất xanh).
+Đáp án d: Đúng
+Giải thích d: Đúng, các thị trường nhập khẩu (EU, Mỹ) đòi hỏi chứng chỉ xanh và an sinh lao động.
+---
+
+[PHẦN 3: CÂU HỎI TRẢ LỜI NGẮN]
+Câu 1: Năng lượng tái tạo còn được gọi bằng cụm từ chỉ tính chất thân thiện với môi trường là năng lượng gì (chỉ điền từ, ví dụ: sạch)?
+Đáp án: sạch
+Giải thích: Năng lượng tái tạo không phát thải ô nhiễm được gọi là năng lượng sạch.
+---
+Câu 2: Cách mạng công nghiệp lần thứ tư còn được viết tắt phổ biến bằng con số kèm dấu chấm nào (chỉ điền số, ví dụ: 4.0)?
+Đáp án: 4.0
+Giải thích: Cách mạng công nghiệp 4.0 (Industry 4.0).
+---
+Câu 3: Trong Chương 11 "Địa lí ngành công nghiệp" Sách giáo khoa Địa lí 10 (Bộ Kết nối tri thức với cuộc sống), bao gồm tất cả bao nhiêu bài học (kể từ Bài 28 đến Bài 32)?
+Đáp án: 5
+Giải thích: Chương 11 gồm 5 bài học: Bài 28, 29, 30, 31 và 32.
+---
