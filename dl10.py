@@ -351,7 +351,7 @@ elif menu == "5. Sinh quyển & Vỏ địa lí: Quy luật đai cao (Bài 15, 1
     st.subheader(f"📍 Tại độ cao khảo sát: {user_elev} m")
     st.info(f"🏔️ **VÀNH ĐAI CẢNH QUAN:** {zone}")
     st.success(f"🌿 **THỰC VẬT TIÊU BIỂU:** {vegetation}")
-    st.warning(f"🪨 **NHÓM THỔ NHƯỠNG CHÍNH:** {soil}")
+    st.warning(f"🟤 **NHÓM THỔ NHƯỠNG CHÍNH:** {soil}")
 
 # ----------------- MÔ-ĐUN 6: TRA CỨU & LUYỆN TẬP -----------------
 elif menu == "6. Tra cứu thuật ngữ & Luyện tập tương tác":
