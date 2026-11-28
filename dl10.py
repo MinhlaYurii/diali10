@@ -493,7 +493,7 @@ elif menu == "7. 🎮 Trạm trò chơi thư giãn & Giảm stress ":
             st.warning("⚠️ CẢNH BÁO: Mở quá lớn làm cạn kiệt nguồn nước tích trữ của nhà máy điện mùa khô!")
         else:
             st.success("✅ THÀNH CÔNG: Bạn đã điều phối dòng chảy sông Hồng ở mức an toàn tuyệt đối!")
-if menu == "8. ôn tập, kiểm tra":
+if menu == "8. Ôn tập, kiểm tra":
     st.header("Luyện đề và các đề kiểm tra tham khảo")
     st.markdown("""
     *Nhằm mục đích ôn lại kiến thức đã học*
