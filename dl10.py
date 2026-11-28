@@ -154,13 +154,13 @@ if menu == "1. Trang chủ & Giới thiệu chương trình":
     
     col1, col2, col3, col4 = st.columns(4)
     with col1:
-        st.info("🗺️ **Bản đồ số & WebGIS**\nTrực quan hóa hoàn lưu khí quyển, đới khí hậu, phương pháp biểu hiện không gian ")
+        st.info("🗺️ **Bản đồ số & WebGIS** \nTrực quan hóa hoàn lưu khí quyển, đới khí hậu, phương pháp biểu hiện không gian ")
     with col2:
-        st.success("🔬 **Mô phỏng Động học**\nTương tác thời gian thực với hiệu ứng Phơn, quy luật đoạn nhiệt, vành đai thực vật ")
+        st.success("🔬 **Mô phỏng Động học** \nTương tác thời gian thực với hiệu ứng Phơn, quy luật đoạn nhiệt, vành đai thực vật ")
     with col3:
-        st.warning("📊 **Trạm phân tích tự động**\nXử lý biểu đồ khí hậu, thủy chế sông ngòi và cây quyết định chẩn đoán tự động ")
+        st.warning("📊 **Trạm phân tích tự động** \nXử lý biểu đồ khí hậu, thủy chế sông ngòi và cây quyết định chẩn đoán tự động ")
     with col4:
-        st.error("🎮 **GeoArcade Thư giãn**\nCác trò chơi trí tuệ ngắn giúp giải tỏa căng thẳng sau các bài tính toán số liệu.")
+        st.error("🎮 **GeoArcade Thư giãn** \nCác trò chơi trí tuệ ngắn giúp giải tỏa căng thẳng sau các bài tính toán số liệu.")
 
 #  MÔ-ĐUN 2: HIỆU ỨNG PHƠN (BÀI 9) 
 elif menu == "2. Khí quyển: Mô phỏng Hiệu ứng Phơn (Bài 9)":
