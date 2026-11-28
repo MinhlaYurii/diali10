@@ -122,7 +122,7 @@ st.set_page_config(
     page_title="Phòng thí nghiệm - Số Hóa Tương Tác Địa lý 10",
     page_icon="🌍",
     layout="wide",
-    initial_sidebar_state="expanded"
+    initial_sidebar_state="collapsed"
 )
 
 #  THANH ĐIỀU HƯỚNG BÊN TRÁI 
