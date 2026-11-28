@@ -139,7 +139,7 @@ menu = st.sidebar.radio(
         "5. Sinh quyển & Vỏ địa lí: Quy luật đai cao (Bài 15, 18)",
         "6. Tra cứu thuật ngữ & Luyện tập tương tác",
         "7. 🎮 Trạm trò chơi thư giãn & Giảm stress ",
-        "8. ôn tập, kiểm tra",
+        "8. Ôn tập, kiểm tra",
        
     ]
 )
